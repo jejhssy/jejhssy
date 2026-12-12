@@ -14,11 +14,5 @@
 <br>
 
 <p align="center">
-  <img src="assets/devices.svg" alt="devices" width="100%">
-</p>
-
-<br>
-
-<p align="center">
-  <img src="github-metrics.svg" alt="activity" width="100%">
+  <img src="assets/devices.png" alt="devices" width="100%">
 </p>
