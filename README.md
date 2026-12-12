@@ -14,5 +14,8 @@
 <br>
 
 <p align="center">
-  <img src="assets/devices.png" alt="devices" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/devices-dark.png">
+    <img src="assets/devices-light.png" alt="devices" width="100%">
+  </picture>
 </p>
