@@ -11,47 +11,39 @@
 <table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
-
-### 🛠 skyward-ports
-
-把 Rust 写的 Android recovery 移植到天玑平台。
-
-`chopin` Redmi Note 10 Pro 5G
-`pgjm10` OPPO K10 5G
-
-自动解密挂载 `/data` · 完整刷机包
-
+<h3>🛠 <a href="https://github.com/jejhssy/skyward-ports">skyward-ports</a></h3>
+<p>
+把 Rust 写的 Android recovery 移植到天玑平台。<br>
+<code>chopin</code> Redmi Note 10 Pro 5G<br>
+<code>pgjm10</code> OPPO K10 5G<br>
+自动解密挂载 <code>/data</code> · 完整刷机包
+</p>
 </td>
 <td width="50%" valign="top">
-
-### 🔓 xiaomi-mtk-510-root
-
-小米 MediaTek 5.10 内核临时 root，单文件。
-
-5.10.136 / 168 / 198 / 209 / 226 / 236
-
+<h3>🔓 xiaomi-mtk-510-root</h3>
+<p>
+小米 MediaTek 5.10 内核临时 root，单文件。<br>
+5.10.136 / 168 / 198 / 209 / 226 / 236<br>
 免刷机 · 免解锁 · 重启失效
-
+</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🧩 MIKMTK6895UNLOCK
-
-MT6895 平台 Bootloader 解锁工具。
-
-PySide6 · Windows
-
+<h3>🧩 MIKMTK6895UNLOCK</h3>
+<p>
+MT6895 平台 Bootloader 解锁工具。<br>
+PySide6 · Windows<br>
+自动识别机型 · 一键跑完流程
+</p>
 </td>
 <td width="50%" valign="top">
-
-### 📱 魅族 20 GSI
-
-GSI 移植修复包。
-
-相机 · UDFPS · 状态栏挖孔 · 显示密度 · VoLTE/IMS
-
+<h3>📱 魅族 20 GSI</h3>
+<p>
+GSI 移植修复包，Magisk 模块 + 技术笔记。<br>
+相机 · UDFPS 屏下指纹 · 状态栏挖孔<br>
+显示密度 · VoLTE / IMS
+</p>
 </td>
 </tr>
 </table>
